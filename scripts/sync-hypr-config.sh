@@ -2,7 +2,7 @@
 # Generates ~/.config/hypr/hyprexpo_config.lua from plugin settings and ensures hyprland.lua requires it.
 set -euo pipefail
 
-COLUMNS="${1:-3}"
+GRID_COLUMNS="${1:-3}"
 GAPS_IN="${2:-8}"
 GAPS_OUT="${3:-12}"
 BG_COL="${4:-#111111}"
@@ -20,7 +20,9 @@ if [[ ! "$BG_HEX" =~ ^[0-9a-fA-F]{6}$ ]]; then
 fi
 
 # Sanitize numeric arguments
-[[ "$COLUMNS" =~ ^[0-9]+$ ]] || COLUMNS=3
+[[ "$GRID_COLUMNS" =~ ^[0-9]+$ ]] || GRID_COLUMNS=3
+if (( GRID_COLUMNS < 1 )); then GRID_COLUMNS=1; fi
+if (( GRID_COLUMNS > 5 )); then GRID_COLUMNS=5; fi
 [[ "$GAPS_IN" =~ ^[0-9]+$ ]] || GAPS_IN=8
 [[ "$GAPS_OUT" =~ ^[0-9]+$ ]] || GAPS_OUT=12
 if [[ "$WORKSPACE_METHOD" != "center current" && "$WORKSPACE_METHOD" != "first 1" ]]; then
@@ -59,7 +61,7 @@ end
 hl.config({
 	plugin = {
 		hyprexpo = {
-			columns = ${COLUMNS},
+			columns = ${GRID_COLUMNS},
 			rows = 0,
 			gaps_in = ${GAPS_IN},
 			gaps_out = ${GAPS_OUT},
