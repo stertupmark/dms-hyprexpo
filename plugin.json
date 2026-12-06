@@ -5,6 +5,10 @@
     "version": "1.0.0",
     "author": "Mark Sterling",
     "icon": "grid_view",
+    "screenshot": "https://raw.githubusercontent.com/stertupmark/dms-hyprexpo/main/docs/screenshot.jpg",
+    "screenshots": [
+        "https://raw.githubusercontent.com/stertupmark/dms-hyprexpo/main/docs/screenshot.jpg"
+    ],
     "type": "widget",
     "capabilities": [
         "dankbar-widget"

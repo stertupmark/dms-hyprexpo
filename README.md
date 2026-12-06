@@ -2,6 +2,8 @@
 
 A user-installable [Dux Modular Shell (DMS)](https://github.com/AvengeMedia/DankMaterialShell) plugin that brings a GNOME Activities / macOS Mission Control-style live workspace & window overview to **Hyprland 0.55+** (powered by [`sandwichfarm/hyprexpo`](https://github.com/sandwichfarm/hyprexpo)).
 
+![HyprExpo Overview 3x3 Grid](docs/screenshot.jpg)
+
 ## Features
 
 - **Live GPU-accelerated workspace & window grid** with drag-and-drop window previews and keyboard navigation.
