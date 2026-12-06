@@ -32,7 +32,7 @@ A user-installable [Dux Modular Shell (DMS)](https://github.com/AvengeMedia/Dank
 ## Install
 
 ```bash
-git clone <your-repo-url> dms-hyprexpo
+git clone https://github.com/stertupmark/dms-hyprexpo.git
 cd dms-hyprexpo
 ./install.sh
 ```
