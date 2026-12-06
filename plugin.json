@@ -1,0 +1,23 @@
+{
+    "id": "hyprexpoOverview",
+    "name": "HyprExpo Overview",
+    "description": "GNOME-style live workspace & window overview for Hyprland (powered by sandwichfarm/hyprexpo) with DankBar toggle, Settings UI, and ABI-safe auto-builder",
+    "version": "1.0.0",
+    "author": "Mark Sterling",
+    "icon": "grid_view",
+    "type": "widget",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "component": "./HyprExpoWidget.qml",
+    "settings": "./HyprExpoSettings.qml",
+    "requires_dms": ">=2.0.0",
+    "requires": [
+        "hyprctl"
+    ],
+    "permissions": [
+        "settings_read",
+        "settings_write",
+        "process"
+    ]
+}
